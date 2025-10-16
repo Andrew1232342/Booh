@@ -1,0 +1,83 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+  .uslugi {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+
+    &__item {
+      padding: index.fluid(20, 10) index.fluid(20, 10);
+      border: 1px solid #d1d1d1;
+      width: 50%;
+      transition: all .2s linear;
+      cursor: pointer;
+
+      &:hover {
+        box-shadow: 3px 5px 3px 5px #000000;
+        transform: scale(1.02);
+      }
+
+      &__block {
+        align-items: center;
+        column-gap: index.fluid(25, 20);
+        display: flex;
+      }
+
+      &__text {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        row-gap: index.fluid(5, 3);
+
+        &__title {
+          font-weight: 700;
+          font-size: index.fluid(17, 15);
+        }
+
+        &__suptitle {
+          font-size: index.fluid(15, 13);
+          font-weight: 300;
+        }
+      }
+
+      img {
+        width: 30%;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

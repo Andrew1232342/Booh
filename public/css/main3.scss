@@ -1,0 +1,67 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+  .rekvezit {
+    width: 100%;
+
+    &__item {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      padding: index.fluid(10, 8) index.fluid(12, 10);
+      font-size: index.fluid(17, 15);
+
+      &:nth-child(n) {
+        background-color: #FFFFFF;
+      }
+
+      &:nth-child(2n) {
+        background-color: #DBF4FF;
+      }
+
+      &__title {
+        font-weight: 600;
+        width: 35%;
+      }
+
+      &__suptitle {
+        text-align: left;
+        font-weight: 400;
+        width: 65%;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

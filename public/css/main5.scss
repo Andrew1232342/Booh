@@ -1,0 +1,36 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

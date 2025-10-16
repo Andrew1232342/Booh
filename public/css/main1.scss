@@ -1,0 +1,58 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+
+  @include index.tablet {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  @include index.mobile {
+    margin: 0 auto;
+  }
+
+  &__title {
+    img {
+      margin-bottom: index.fluid(30, 20);
+    }
+  }
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+  &__title {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    row-gap: index.fluid(10, 5);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

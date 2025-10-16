@@ -1,0 +1,131 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+a {
+    text-decoration: none;
+    color: #0a0a0a;
+}
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+  .tarif {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    row-gap: index.fluid(30, 20);
+
+      a {
+          color: #0a0a0a;
+      }
+
+    &__item {
+      border: 1px solid #cfcfcf;
+      border-radius: index.fluid(10, 5);
+      padding: index.fluid(30, 20) index.fluid(40, 10);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      column-gap: index.fluid(20, 10);
+
+      img {
+        @include index.mobile {
+          width: 20%;
+        }
+      }
+
+      &__price {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        row-gap: index.fluid(10, 7);
+
+
+        &__number {
+          font-weight: 700;
+          font-size: index.fluid(30, 20);
+
+          @include index.mobile {
+            font-size: index.fluid(20, 15);
+          }
+        }
+
+        &__button {
+          padding: index.fluid(10, 7) index.fluid(30, 10);
+          background-color: #3372E8;
+          color: #FFFFFF;
+          border-radius: index.fluid(7, 5);
+          width: fit-content;
+          cursor: pointer;
+        }
+      }
+
+      &__text {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        row-gap: index.fluid(10, 7);
+        width: 40%;
+
+        &__title {
+          font-weight: 700;
+          font-size: index.fluid(25, 20);
+
+          @include index.mobile {
+            font-size: index.fluid(22, 17);
+          }
+        }
+
+        &__nalichea {
+          display: flex;
+          justify-content: space-between;
+          column-gap: 2px;
+          align-items: center;
+          width: fit-content;
+          column-gap: index.fluid(10, 7);
+
+          &__block {
+            padding: index.fluid(0.05, 0.03);
+            color: #41f400;
+            border: 1px solid #b1b1b1;
+            border-radius: 7px;
+            font-size: index.fluid(15, 12);
+
+          }
+        }
+      }
+
+    }
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

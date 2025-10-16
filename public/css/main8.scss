@@ -1,0 +1,133 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+    .grok2 {
+        row-gap: 0;
+    }
+  .nastraivaem {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    row-gap: index.fluid(50, 30);
+
+    &__item {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      column-gap: index.fluid(30, 20);
+      margin-bottom: index.fluid(50, 40);
+
+        .grok2 {
+            row-gap: 0;
+        }
+
+      @include index.mobile {
+        flex-direction: column;
+        column-gap: index.fluid(15, 10);
+        text-align: center;
+        align-items: center;
+      }
+
+      img {
+        width: 40%;
+        height: 40%;
+
+        @include index.mobile {
+          width: 70%;
+        }
+      }
+
+      &__text {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        row-gap: index.fluid(10, 7);
+        width: 100vh;
+
+        @include index.mobile {
+          width: fit-content;
+        }
+
+        a {
+          text-decoration: navajowhite;
+          color: #333;
+        }
+
+        &__title {
+          font-size: index.fluid(25, 20);
+          font-weight: 700;
+        }
+
+        &__suptitle {
+          font-size: index.fluid(13, 12);
+          font-weight: 300;
+        }
+
+          .grok1 {
+              font-size: index.fluid(20, 18);
+              font-weight: 400;
+          }
+
+        &__button {
+          cursor: pointer;
+          transition: all .2s linear;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          width: fit-content;
+          column-gap: index.fluid(7, 4);
+          transition: all .2s linear;
+
+
+          @include index.mobile {
+            margin: 0 auto;
+          }
+
+          &:hover {
+            transform: scale(1.01);
+          }
+
+          div {
+            transition: all .2s linear;
+          }
+
+          &:hover div{
+            transform: translateX(index.fluid(8, 5));
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

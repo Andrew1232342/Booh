@@ -1,0 +1,88 @@
+@use './helpers/index';
+
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+.content {
+  width: 75%;
+
+  @include index.tablet {
+    width: 100%;
+  }
+
+  .accordion-button {
+    font-weight: 700;
+    padding: index.fluid(30, 5) index.fluid(10, 3);
+  }
+
+  .vopros {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: index.fluid(30, 20);
+    font-weight: 700;
+
+    &__item {
+      padding: index.fluid(20, 10) index.fluid(17, 12);
+      border: 1px solid #e1e1e1;
+      border-radius: index.fluid(5, 3);
+      cursor: pointer;
+      transition: all .2s linear;
+
+      &:hover {
+        border-top: 2px solid #0f4298;
+        transform: scale(1.03);
+      }
+
+      &__block1 {
+        border: 1px solid #e1e1e1;
+        padding: index.fluid(30, 20);
+        transition: opacity .2s linear;
+        display: none;
+      }
+
+      &__block2 {
+        border: 1px solid #e1e1e1;
+        padding: index.fluid(30, 20);
+        display: none;
+      }
+
+      &__block3 {
+        border: 1px solid #e1e1e1;
+        padding: index.fluid(30, 20);
+        display: none;
+      }
+
+      &__block4 {
+        border: 1px solid #e1e1e1;
+        padding: index.fluid(30, 20);
+        display: none;
+      }
+    }
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
