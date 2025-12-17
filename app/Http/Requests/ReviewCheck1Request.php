@@ -25,6 +25,7 @@ class ReviewCheck1Request extends FormRequest
             'name' => 'required|max:255|min:4',
             'email' => 'required|max:255|min:4',
             'phone' => 'required|max:255|min:4',
+            'product' => 'required|max:255|min:4',
             'message' => 'max:255|min:4',
         ];
     }

@@ -257,7 +257,7 @@ class MainController extends Controller
 
         $review->save();
 
-        $this->sendMessage($data);
+        $this->sendMessageTarif($data);
 
         return redirect()->route('home');
     }
@@ -266,7 +266,36 @@ class MainController extends Controller
      * @param array<string> $data
      * @return void
      */
-    private function sendMessage(array $data): void
+    private function sendMessageTarif(array $data): void
+    {
+        // Получаем данные из формы
+        $message = "Новый заказ:\n\n" .
+            "Имя: " . $data['name'] . "\n" .
+            "Email: " . $data['email'] . "\n" .
+            "Телефон: " . $data['phone'] ."\n" .
+            "Тариф: " . $data['product'] ."\n" .
+            "Сообщение: \n" . $data['message'] ."\n";
+        // и так далее для других полей формы
+
+        $botToken = config('services.telegram.token'); // Ваш токен из @BotFather
+        $chatId = config('services.telegram.chat_id'); // ID чата, в который нужно отправить сообщение
+
+        try {
+            $client = new Client();
+            $client->post("https://api.telegram.org/bot{$botToken}/sendMessage", [
+                'form_params' => [
+                    'chat_id' => $chatId,
+                    'text' => $message,
+                ],
+            ]);
+
+            //return back()->with('success', 'Заявка успешно отправлена!');
+        } catch (GuzzleException $e) {
+            back()->with('error', 'Ошибка отправки заявки.');
+            return;
+        }
+    }
+    private function sendMessage1(array $data): void
     {
         // Получаем данные из формы
         $message = "Новый заказ:\n\n" .

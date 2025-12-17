@@ -365,6 +365,15 @@ svg * {
   transition-duration: 0s !important;
 }
 
+@media (width <= 28.18625rem) {
+  html, body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+  }
+}
+
 a {
   text-decoration: none;
   color: #0a0a0a;
@@ -380,6 +389,12 @@ a {
 .headerr {
   width: 100%;
   border-bottom: 1px solid #B5B5B5;
+}
+@media (width <= 28.18625rem) {
+  .headerr {
+    padding-bottom: clamp(1.0625rem, 1.0020661157rem + 0.2479338843vw, 1.25rem);
+    padding-top: clamp(1.0625rem, 1.0020661157rem + 0.2479338843vw, 1.25rem);
+  }
 }
 
 .grok5 {
@@ -409,6 +424,11 @@ a {
   background-color: #FFFFFF;
   display: none;
 }
+@media (width <= 28.18625rem) {
+  .header__fixed {
+    height: fit-content;
+  }
+}
 .header__fixed header {
   display: flex;
   justify-content: space-between;
@@ -421,6 +441,12 @@ a {
   display: none;
   flex-direction: column;
   justify-content: space-between;
+}
+@media (width <= 28.18625rem) {
+  .header__fixed header .burger {
+    width: clamp(1.6875rem, 1.6270661157rem + 0.2479338843vw, 1.875rem);
+    height: clamp(1.0625rem, 1.0020661157rem + 0.2479338843vw, 1.25rem);
+  }
 }
 @media (width <= 75.06125rem) {
   .header__fixed header .burger {
@@ -441,6 +467,11 @@ a {
 }
 .header__fixed header .header__title img {
   display: inline-block;
+}
+@media (width <= 28.18625rem) {
+  .header__fixed header .header__title img {
+    width: clamp(3.75rem, 3.347107438rem + 1.652892562vw, 5rem);
+  }
 }
 .header__fixed header .header__title .header__name {
   font-size: clamp(1.875rem, 1.472107438rem + 1.652892562vw, 3.125rem);
@@ -536,10 +567,16 @@ a {
   justify-content: space-between;
   column-gap: 0.625rem;
 }
+@media (width <= 28.18625rem) {
+  .header .header1 {
+    flex-direction: column;
+    row-gap: clamp(0.4375rem, 0.3770661157rem + 0.2479338843vw, 0.625rem);
+  }
+}
 .header .header1 .btn {
   color: #b5b5b5;
   font-weight: 300;
-  font-size: clamp(0.75rem, 0.6895661157rem + 0.2479338843vw, 0.9375rem);
+  font-size: clamp(0.9375rem, 0.8367768595rem + 0.4132231405vw, 1.25rem);
 }
 .header .header1 .btn:active {
   border: 0;
@@ -550,6 +587,11 @@ a {
 .header .header1__phone {
   font-weight: bold;
   font-size: 0.9375rem;
+}
+@media (width <= 28.18625rem) {
+  .header .header1__phone {
+    font-size: clamp(0.625rem, 0.5847107438rem + 0.1652892562vw, 0.75rem);
+  }
 }
 .header .header1__button {
   font-size: 0.9375rem;
@@ -585,6 +627,12 @@ header .burger {
   flex-direction: column;
   justify-content: space-between;
 }
+@media (width <= 28.18625rem) {
+  header .burger {
+    width: clamp(1.6875rem, 1.6270661157rem + 0.2479338843vw, 1.875rem);
+    height: clamp(1.0625rem, 1.0020661157rem + 0.2479338843vw, 1.25rem);
+  }
+}
 @media (width <= 75.06125rem) {
   header .burger {
     display: flex;
@@ -611,11 +659,21 @@ header .header__title .header__name {
   font-weight: 400;
   font-style: normal;
 }
+@media (width <= 28.18625rem) {
+  header .header__title .header__name {
+    font-size: clamp(2.5rem, 2.298553719rem + 0.826446281vw, 3.125rem);
+  }
+}
 header .header__title .header__suptitle {
   width: clamp(15.625rem, 15.020661157rem + 2.479338843vw, 17.5rem);
   font-size: clamp(0.625rem, 0.5847107438rem + 0.1652892562vw, 0.75rem);
   font-weight: 300;
   font-style: italic;
+}
+@media (width <= 28.18625rem) {
+  header .header__title .header__suptitle {
+    display: none;
+  }
 }
 @media (width <= 75.06125rem) {
   header nav {
@@ -764,6 +822,11 @@ header nav ul li .dropdown-menu li a:hover {
   font-size: clamp(0.625rem, 0.020661157rem + 2.479338843vw, 2.5rem);
   font-weight: 700;
 }
+@media (width <= 28.18625rem) {
+  .slider__title {
+    display: none;
+  }
+}
 
 .slider__text {
   position: absolute;
@@ -772,6 +835,11 @@ header nav ul li .dropdown-menu li a:hover {
   width: clamp(12.5rem, 7.0609504132rem + 22.3140495868vw, 29.375rem);
   height: clamp(8.3125rem, 7.1239669421rem + 4.8760330579vw, 12rem);
   font-size: clamp(0.5rem, 0.3589876033rem + 0.5785123967vw, 0.9375rem);
+}
+@media (width <= 28.18625rem) {
+  .slider__text {
+    display: none;
+  }
 }
 
 .PHOTO {
@@ -794,6 +862,13 @@ header nav ul li .dropdown-menu li a:hover {
   font-weight: 500;
   color: #717171;
   text-align: left;
+}
+@media (width <= 28.18625rem) {
+  .PHOTO .photo__item .text1 {
+    padding-right: clamp(0.4375rem, 0.3770661157rem + 0.2479338843vw, 0.625rem);
+    padding-left: clamp(0.4375rem, 0.3770661157rem + 0.2479338843vw, 0.625rem);
+    text-align: center;
+  }
 }
 .PHOTO .photo__item img {
   margin: 0 auto;
@@ -828,6 +903,11 @@ h1 {
   padding-right: clamp(5rem, 4.597107438rem + 1.652892562vw, 6.25rem);
   padding: clamp(1.25rem, 0.847107438rem + 1.652892562vw, 2.5rem);
 }
+@media (width <= 28.18625rem) {
+  .USLUGI .uslugi__item {
+    height: fit-content;
+  }
+}
 @media (width <= 63.99875rem) {
   .USLUGI .uslugi__item {
     width: 100%;
@@ -838,8 +918,18 @@ h1 {
   display: flex;
   column-gap: clamp(1.25rem, 0.847107438rem + 1.652892562vw, 2.5rem);
 }
+@media (width <= 28.18625rem) {
+  .USLUGI .uslugi__item .uslugi__wrap img {
+    width: clamp(5rem, 4.597107438rem + 1.652892562vw, 6.25rem);
+  }
+}
 .USLUGI .uslugi__item .uslugi__wrap .uslugi__text .uslugi__title {
   margin-bottom: clamp(0.5rem, 0.4597107438rem + 0.1652892562vw, 0.625rem);
+}
+@media (width <= 28.18625rem) {
+  .USLUGI .uslugi__item .uslugi__wrap .uslugi__text .uslugi__title {
+    font-size: clamp(0.75rem, 0.6895661157rem + 0.2479338843vw, 0.9375rem);
+  }
 }
 .USLUGI .uslugi__item .uslugi__wrap .uslugi__text p {
   font-weight: 300;
@@ -847,6 +937,11 @@ h1 {
 }
 .USLUGI .uslugi__item .uslugi__wrap .uslugi__text p:not(:last-child) {
   margin-bottom: clamp(0.3125rem, 0.2520661157rem + 0.2479338843vw, 0.5rem);
+}
+@media (width <= 28.18625rem) {
+  .USLUGI .uslugi__item .uslugi__wrap .uslugi__text p {
+    font-size: clamp(0.5rem, 0.4597107438rem + 0.1652892562vw, 0.625rem);
+  }
 }
 
 .PRODUCT {
@@ -944,8 +1039,23 @@ h1 {
   display: flex;
   justify-content: space-between;
 }
+@media (width <= 28.18625rem) {
+  .FORM .form .form__input {
+    flex-direction: column;
+  }
+}
 .FORM .form .form__input .form__inputs {
   width: 32%;
+}
+@media (width <= 28.18625rem) {
+  .FORM .form .form__input .form__inputs {
+    width: 100%;
+  }
+}
+@media (width <= 28.18625rem) {
+  .FORM .form .form__input .form__inputs:last-child {
+    margin-bottom: clamp(0.8125rem, 0.7722107438rem + 0.1652892562vw, 0.9375rem);
+  }
 }
 .FORM .form .form__textaria {
   width: 100%;
@@ -999,17 +1109,41 @@ footer {
   color: #B9B9B9;
   padding-top: clamp(1.875rem, 1.673553719rem + 0.826446281vw, 2.5rem);
 }
+@media (width <= 28.18625rem) {
+  footer {
+    height: fit-content;
+  }
+}
 footer h2 {
   font-size: clamp(1.25rem, 1.048553719rem + 0.826446281vw, 1.875rem);
   margin-bottom: clamp(0.625rem, 0.423553719rem + 0.826446281vw, 1.25rem);
+}
+@media (width <= 28.18625rem) {
+  footer h2 {
+    font-size: clamp(0.875rem, 0.8145661157rem + 0.2479338843vw, 1.0625rem);
+    width: 100%;
+    text-align: center;
+  }
 }
 footer .footer11 {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+@media (width <= 28.18625rem) {
+  footer .footer11 {
+    flex-direction: column;
+  }
+}
 footer .footer11 .footer1 {
   width: 30%;
+}
+@media (width <= 28.18625rem) {
+  footer .footer11 .footer1 {
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: clamp(0.9375rem, 0.8367768595rem + 0.4132231405vw, 1.25rem);
+  }
 }
 footer .footer {
   display: flex;
@@ -1019,6 +1153,12 @@ footer .footer {
   column-gap: clamp(0.3125rem, 0.2117768595rem + 0.4132231405vw, 0.625rem);
   font-size: clamp(1rem, 0.9194214876rem + 0.3305785124vw, 1.25rem);
 }
+@media (width <= 28.18625rem) {
+  footer .footer {
+    margin: 0 auto;
+    margin-bottom: clamp(0.875rem, 0.8145661157rem + 0.2479338843vw, 1.0625rem);
+  }
+}
 footer .footer:not(:last-child) {
   margin-bottom: clamp(0.125rem, 0.1048553719rem + 0.0826446281vw, 0.1875rem);
 }
@@ -1027,10 +1167,21 @@ footer .footer__map {
   align-items: center;
   justify-content: center;
 }
+@media (width <= 28.18625rem) {
+  footer .footer__map:last-child {
+    padding-bottom: clamp(2.5rem, 2.298553719rem + 0.826446281vw, 3.125rem);
+  }
+}
 footer .footer__map .footer__text {
   width: 50%;
   display: flex;
   justify-content: space-between;
+}
+@media (width <= 28.18625rem) {
+  footer .footer__map .footer__text {
+    text-align: center;
+    width: 50%;
+  }
 }
 footer .footer__map .footer__text .footer__soc {
   cursor: pointer;

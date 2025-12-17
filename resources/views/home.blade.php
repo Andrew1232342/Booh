@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/IMAGE 2025-09-18 11_15_56 2.png">
     <link rel="stylesheet" href="{{ asset('css/main.css') }}">
     <title>БухСервис</title>
 </head>

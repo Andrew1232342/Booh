@@ -383,6 +383,12 @@ svg * {
   margin-bottom: clamp(1.25rem, 1.048553719rem + 0.826446281vw, 1.875rem);
   width: 100%;
 }
+@media (width <= 28.18625rem) {
+  .content .rukovodstvo img {
+    width: 35%;
+    height: 35%;
+  }
+}
 .content .rukovodstvo .rukovodstvo__text {
   height: fit-content;
   width: 60%;
@@ -391,10 +397,20 @@ svg * {
   font-weight: 700;
   font-size: clamp(1.25rem, 1.048553719rem + 0.826446281vw, 1.875rem);
 }
+@media (width <= 28.18625rem) {
+  .content .rukovodstvo .rukovodstvo__text .rukovodstvo__title {
+    font-size: clamp(0.625rem, 0.423553719rem + 0.826446281vw, 1.25rem);
+  }
+}
 .content .rukovodstvo .rukovodstvo__text .rukovodstvo__suptitle {
   font-weight: 600;
   font-size: clamp(0.9375rem, 0.736053719rem + 0.826446281vw, 1.5625rem);
   margin-bottom: clamp(0.9375rem, 0.8367768595rem + 0.4132231405vw, 1.25rem);
+}
+@media (width <= 28.18625rem) {
+  .content .rukovodstvo .rukovodstvo__text .rukovodstvo__suptitle {
+    margin-bottom: clamp(0.4375rem, 0.3770661157rem + 0.2479338843vw, 0.625rem);
+  }
 }
 .content .rukovodstvo .rukovodstvo__text p {
   font-size: clamp(0.8125rem, 0.7722107438rem + 0.1652892562vw, 0.9375rem);
@@ -402,6 +418,16 @@ svg * {
 }
 .content .rukovodstvo .rukovodstvo__text p:not(:last-child) {
   margin-bottom: clamp(0.5rem, 0.4597107438rem + 0.1652892562vw, 0.625rem);
+}
+@media (width <= 28.18625rem) {
+  .content .rukovodstvo .rukovodstvo__text p:not(:last-child) {
+    margin-bottom: clamp(0.1875rem, 0.1472107438rem + 0.1652892562vw, 0.3125rem);
+  }
+}
+@media (width <= 28.18625rem) {
+  .content .rukovodstvo .rukovodstvo__text p {
+    font-size: clamp(0.4375rem, 0.3770661157rem + 0.2479338843vw, 0.625rem);
+  }
 }
 
 /*# sourceMappingURL=main2.css.map */
